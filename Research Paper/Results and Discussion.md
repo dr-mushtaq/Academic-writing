@@ -422,6 +422,8 @@ Answering these questions will make your analysis more meaningful.
 - While DL models are said to perform worse due to dataset size, no empirical evidence (e.g., learning curves or training loss) is provided. Consider including such analysis or tempering the claim.
 - The manuscript is lengthy and repetitive in places. Please revise for clarity, conciseness, and tone consistency (avoid switching between first-person and third-person narrative). Ensure that all figures and tables are clearly labelled and explicitly referenced in 
   the text. Captions should explain key findings, not just describe the visual. Correct typographical and formatting errors (e.g., “KNN-KSTM” likely refers to KNN-LSTM).
+- Insufficient baseline comparison The paper compares ARIMA, LSTM, TSMixer, DASNet, and several hybrid models, but it does not include recent state-of-the-art traffic forecasting models such as Graph Neural Networks, Graph Convolutional Networks, Transformer-based models (e.g., Informer, Autoformer, PatchTST), or advanced MLP-based models (e.g., TimesNet, LightTS). Since these are discussed in the related work, they should also be considered as baselines.
+
   
 # References
 -[Results and Discussion Rewritten – Academic Style](https://chatgpt.com/c/6916e8c3-d314-8323-8c30-1fa3b86329b2)

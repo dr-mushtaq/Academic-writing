@@ -423,6 +423,8 @@ Answering these questions will make your analysis more meaningful.
 - The manuscript is lengthy and repetitive in places. Please revise for clarity, conciseness, and tone consistency (avoid switching between first-person and third-person narrative). Ensure that all figures and tables are clearly labelled and explicitly referenced in 
   the text. Captions should explain key findings, not just describe the visual. Correct typographical and formatting errors (e.g., “KNN-KSTM” likely refers to KNN-LSTM).
 - Insufficient baseline comparison The paper compares ARIMA, LSTM, TSMixer, DASNet, and several hybrid models, but it does not include recent state-of-the-art traffic forecasting models such as Graph Neural Networks, Graph Convolutional Networks, Transformer-based models (e.g., Informer, Autoformer, PatchTST), or advanced MLP-based models (e.g., TimesNet, LightTS). Since these are discussed in the related work, they should also be considered as baselines.
+- (d) Data splitting method is not specified The paper states an 80/20 split but does not clarify whether the split is random or chronological. For time-series forecasting, random splitting can cause data leakage. Please specify the splitting strategy and preferably use chronological splitting or rolling-window validation.
+
 
   
 # References

@@ -303,6 +303,8 @@ Example: "We conducted a detailed analysis to identify key trends.
 -  In the introduction section, the way of expressing the problem is not written correctly. The order of the introduction and the main purpose of the research should be written completely. In other parts of the article, the way of writing the method and the results are not followed and it is very ambiguous for the readers (even reviewers). There has been a repetition of the content.
 -  The ideas discussed towards the end of the introduction section are not novel. In fact, they are already being implemented by many healthcare systems across the globe. The authors need to stress the novelty of their idea and moreover discuss the improvements compared to existing models
 -  The novelty of this paper is not clear. The difference between the present work and previous Works should be highlighted
+-  Writing, formatting, and presentation issues (a) Abstract structure The abstract does not follow the journal’s required structure. Please rewrite it with appropriate subheadings, such as Context, Aims, Method, Results, and Conclusions, and keep it within the required word limit.
+
 
 
 ### References

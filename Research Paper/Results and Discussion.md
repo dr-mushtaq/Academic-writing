@@ -425,6 +425,8 @@ Answering these questions will make your analysis more meaningful.
 - Insufficient baseline comparison The paper compares ARIMA, LSTM, TSMixer, DASNet, and several hybrid models, but it does not include recent state-of-the-art traffic forecasting models such as Graph Neural Networks, Graph Convolutional Networks, Transformer-based models (e.g., Informer, Autoformer, PatchTST), or advanced MLP-based models (e.g., TimesNet, LightTS). Since these are discussed in the related work, they should also be considered as baselines.
 - (d) Data splitting method is not specified The paper states an 80/20 split but does not clarify whether the split is random or chronological. For time-series forecasting, random splitting can cause data leakage. Please specify the splitting strategy and preferably use chronological splitting or rolling-window validation.
 - (e) Hyperparameter tuning process is not transparent The paper mentions grid search for ARIMA, but the tuning process for the deep learning models is not clearly described. Please state whether an independent validation set was used or whether tuning was performed directly on the test set.
+- (f) Lack of statistical significance testing The improvements of Hybrid LSTM-TSMixer over DASNet and LSTM are not supported by statistical significance tests. Please consider adding paired t-tests, Wilcoxon signed-rank tests, or cross-validation standard deviations.
+
 
 
   

@@ -191,6 +191,8 @@ If important steps are missing, your methodology needs improvement.
 - Class Imbalance and Performance Metrics The dataset exhibits strong class imbalance, especially in the "Minimal" and "Minor" injury classes, which most models fail to classify accurately. While SMOTE is mentioned, its impact is not evaluated, and no alternative balancing strategies are tested.Include per-class metrics (precision, recall, F1) for a more comprehensive evaluation, and report macro/micro averages. Consider using additional sampling techniques or cost-sensitive methods to improve minority class performance.
 -  Dataset Compatibility and Generalisability. The KSI and RTA datasets differ in structure, duration, and geographical context. Direct comparison should be supported by a harmonisation strategy or limitations clearly acknowledged.
 -  Include a discussion on cultural, infrastructural, and policy differences that may affect the generalizability of findings.
+-  (c) Unclear source of “Graph Network” results Table 9 reports results for “Graph Network,” but the methodology section does not describe this model. Please provide its implementation details or remove it from the results table.
+
 
 # References
 - [How to Write the Title, Abstract, and Introduction of a Research Paper](https://chatgpt.com/c/68e8b628-d3cc-8323-be94-ff1f488784a2)

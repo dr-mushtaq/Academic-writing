@@ -192,6 +192,7 @@ If important steps are missing, your methodology needs improvement.
 -  Dataset Compatibility and Generalisability. The KSI and RTA datasets differ in structure, duration, and geographical context. Direct comparison should be supported by a harmonisation strategy or limitations clearly acknowledged.
 -  Include a discussion on cultural, infrastructural, and policy differences that may affect the generalizability of findings.
 -  (c) Unclear source of “Graph Network” results Table 9 reports results for “Graph Network,” but the methodology section does not describe this model. Please provide its implementation details or remove it from the results table.
+-  (d) Missing details of XAI methods For LIME, the neighborhood generation method and distance metric should be described. For Permutation Feature Importance, please explain how temporal dependencies are handled when features are shuffled. It would also be useful to report stability analysis across multiple runs.
 
 
 # References

@@ -310,6 +310,7 @@ MANUSCRIPT KEYWORDS:
 - Not fully focused. The terms (smart cities, traffic forecasting, intelligent transportation systems, time-series analysis), are more general.
 - References are not in order.
 - The manuscript did not mention any background for how such hybrid models will enhance Traffic
+- 2) The Introduction is not clearly organized. In particular, Sections 1.2 and 1.4 contain overlapping discussions of existing forecasting methods and their limitations. These sections should be reorganized to reduce repetition and more clearly establish the research gap.
 
 
 

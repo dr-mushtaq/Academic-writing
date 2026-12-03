@@ -308,7 +308,8 @@ Example: "We conducted a detailed analysis to identify key trends.
 -  The abstract did not mention any background about the (Explainable AI (XAI)). It is rather than an AI computation model, rather than (Explainable AI (XAI)).
 MANUSCRIPT KEYWORDS:
 - Not fully focused. The terms (smart cities, traffic forecasting, intelligent transportation systems, time-series analysis), are more general.
-- References are not in order. It started with [9], then jumped to [6].
+- References are not in order.
+- The manuscript did not mention any background for how such hybrid models will enhance Traffic
 
 
 

@@ -304,6 +304,8 @@ Example: "We conducted a detailed analysis to identify key trends.
 -  The ideas discussed towards the end of the introduction section are not novel. In fact, they are already being implemented by many healthcare systems across the globe. The authors need to stress the novelty of their idea and moreover discuss the improvements compared to existing models
 -  The novelty of this paper is not clear. The difference between the present work and previous Works should be highlighted
 -  Writing, formatting, and presentation issues (a) Abstract structure The abstract does not follow the journal’s required structure. Please rewrite it with appropriate subheadings, such as Context, Aims, Method, Results, and Conclusions, and keep it within the required word limit.
+-  The abstract did not mention any background about (smart cities) in relation with such AI models.
+
 
 
 

@@ -305,6 +305,10 @@ Example: "We conducted a detailed analysis to identify key trends.
 -  The novelty of this paper is not clear. The difference between the present work and previous Works should be highlighted
 -  Writing, formatting, and presentation issues (a) Abstract structure The abstract does not follow the journal’s required structure. Please rewrite it with appropriate subheadings, such as Context, Aims, Method, Results, and Conclusions, and keep it within the required word limit.
 -  The abstract did not mention any background about (smart cities) in relation with such AI models.
+-  The abstract did not mention any background about the (Explainable AI (XAI)). It is rather than an AI computation model, rather than (Explainable AI (XAI)).
+MANUSCRIPT KEYWORDS:
+Not fully focused. The terms (smart cities, traffic forecasting, intelligent transportation systems, time-series analysis), are more general.
+
 
 
 

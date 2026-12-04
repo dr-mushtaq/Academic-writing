@@ -428,6 +428,8 @@ Answering these questions will make your analysis more meaningful.
 - (f) Lack of statistical significance testing The improvements of Hybrid LSTM-TSMixer over DASNet and LSTM are not supported by statistical significance tests. Please consider adding paired t-tests, Wilcoxon signed-rank tests, or cross-validation standard deviations.
 - (b) Insufficient baseline comparison The paper compares ARIMA, LSTM, TSMixer, DASNet, and several hybrid models, but it does not include recent state-of-the-art traffic forecasting models such as Graph Neural Networks, Graph Convolutional Networks, Transformer-based models (e.g., Informer, Autoformer, PatchTST), or advanced MLP-based models (e.g., TimesNet, LightTS). Since these are discussed in the related work, they should also be considered as baselines.
 - (f) Lack of statistical significance testing The improvements of Hybrid LSTM-TSMixer over DASNet and LSTM are not supported by statistical significance tests. Please consider adding paired t-tests, Wilcoxon signed-rank tests, or cross-validation standard deviations.
+- Results analysis and discussion need more depth (a) Ablation study is not systematic enough Figure 9 only shows results with and without weather and holiday features. It would be helpful to also show:
+
 
 
 

@@ -153,6 +153,9 @@ Set the background and context for your study. Clearly state the research proble
 
 ![](https://github.com/dr-mushtaq/Academic-writing/blob/main/Research%20Paper/write%20Intro.JPG)
 
+
+![](https://github.com/dr-mushtaq/Academic-writing/blob/main/Research%20Paper/Intro.jfif)
+
 The introduction of your paper is your first opportunity to engage your readers. It should clearly outline the problem at hand, why it matters, and what your contributions will be. Avoid vague statements; instead, provide concrete examples and a clear roadmap of what the reader can expect.
 
 <p align="center">

@@ -29,6 +29,8 @@ Without a strong problem statement, research loses focus and purpose.
 
 ![](https://github.com/dr-mushtaq/Academic-writing/blob/main/How%20to%20write%20Research%20Problem.jpg)
 
+![](https://github.com/dr-mushtaq/Academic-writing/blob/main/Research%20Paper/Research%20Problem.jfif)
+
 ## 📑 Table of Contents  
 
 
